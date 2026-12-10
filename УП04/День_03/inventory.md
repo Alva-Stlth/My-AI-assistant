@@ -25,5 +25,5 @@
 | 9 | chunks | База знаний | 3 фрагмента текста | Не применимо | AI-Agent/chunks |
 | 10 | prompts | Промпт | Системная инструкция | Не применимо | AI-Agent/prompts.py |
 | 11 | app.log | Журнал | Журнал событий | Не применимо | AI-Agent/app.log |
-| 12 | chat_history | Журнал | История чата с ИИ-агентом | AI-Agent/chat_history |
+| 12 | chat_history | Журнал | История чата с ИИ-агентом | Не применимо | AI-Agent/chat_history |
 | 13 | russian_trusted_root_ca_pem.crt | Сертификаты | Сертификаты для подключения к API GigaChat | Не применимо | AI-Agent/certs |
